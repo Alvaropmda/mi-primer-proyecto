@@ -1,14 +1,14 @@
 # Mi Primer Proyecto
 
-Este es un projecto de ejemplo para aprender el flujo de contribuciones con Git y GitHub.
+Este es un proyecto de ejemplo para aprender el flujo de contribuciones con Git y GitHub.
 
-## Que hace
+## Qué hace
 
 - Saluda al usuario por nombre
 - Muestra la fecha actual
-- Es facil de ejecutar
+- Es fácil de ejecutar
 
-## Como ejecutar
+## Cómo ejecutar
 
 ```bash
 python hello.py
